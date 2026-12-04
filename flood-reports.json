@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:50:11.752Z",
+ "generatedAt": "2026-12-04T13:40:27.041Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2636
+   "ms": 3435
   },
   {
    "id": "google-news",
@@ -50,7 +50,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1836
+   "ms": 1950
   },
   {
    "id": "rappler",
@@ -60,10 +60,10 @@
    "url": "https://www.rappler.com/feed/",
    "terms": "robots.txt allows /feed/ for general bots; headline + excerpt + link only",
    "status": "ok",
-   "found": 0,
+   "found": 10,
    "reports": 0,
-   "note": "0 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1519
+   "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1518
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1511
+   "ms": 1508
   },
   {
    "id": "philstar",
@@ -89,7 +89,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1593
+   "ms": 1585
   }
  ],
  "reports": [],
@@ -102,7 +102,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-04T01:50:11.752Z"
+   "publishedAt": "2026-12-04T13:40:27.041Z"
   }
  ]
 }
