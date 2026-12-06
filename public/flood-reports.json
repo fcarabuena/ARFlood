@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:44:07.495Z",
+ "generatedAt": "2026-12-06T19:05:57.623Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2668
+   "ms": 5401
   },
   {
    "id": "google-news",
@@ -50,7 +50,7 @@
    "found": 40,
    "reports": 2,
    "note": "40 items, 1 about flooding in the last 24 h, 2 place match(es)",
-   "ms": 2061
+   "ms": 1952
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1556
+   "ms": 1522
   },
   {
    "id": "gma",
@@ -75,8 +75,8 @@
    "status": "ok",
    "found": 15,
    "reports": 0,
-   "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1512
+   "note": "15 items, 1 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1511
   },
   {
    "id": "philstar",
@@ -87,12 +87,52 @@
    "terms": "robots.txt allows /rss/; headline + excerpt + link only",
    "status": "ok",
    "found": 10,
-   "reports": 0,
-   "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1794
+   "reports": 2,
+   "note": "10 items, 1 about flooding in the last 24 h, 2 place match(es)",
+   "ms": 1761
   }
  ],
  "reports": [
+  {
+   "id": "aaa9d6c52d28",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "104210035",
+    "name": "Maningcol, Ozamiz City",
+    "level": "barangay",
+    "city": "Ozamiz City",
+    "province": "Misamis Occidental",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 8.15,
+   "lon": 123.85,
+   "source": "Philstar",
+   "sourceUrl": "https://www.philstar.com/nation/2026/12/07/2575025/ozamiz-residents-evacuated-amid-heavy-rains-flooding",
+   "headline": "Ozamiz residents evacuated amid heavy rains, flooding",
+   "excerpt": "The city disaster risk reduction and management office evacuated residents of Barangay Maningcol here yesterday, as the CDRRMO warned people living in low-lying and landslide-prone areas to remain vigilant amid…",
+   "publishedAt": "2026-12-06T16:00:00.000Z"
+  },
+  {
+   "id": "f520c19aefbf",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "104200000",
+    "name": "Misamis Occidental",
+    "level": "province",
+    "region": "Northern Mindanao",
+    "precision": "province"
+   },
+   "lat": 8.33333,
+   "lon": 123.7,
+   "source": "Philstar",
+   "sourceUrl": "https://www.philstar.com/nation/2026/12/07/2575025/ozamiz-residents-evacuated-amid-heavy-rains-flooding",
+   "headline": "Ozamiz residents evacuated amid heavy rains, flooding",
+   "excerpt": "The city disaster risk reduction and management office evacuated residents of Barangay Maningcol here yesterday, as the CDRRMO warned people living in low-lying and landslide-prone areas to remain vigilant amid…",
+   "publishedAt": "2026-12-06T16:00:00.000Z"
+  },
   {
    "id": "97ccb4edc0d9",
    "kind": "news",
@@ -143,7 +183,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-06T10:44:07.495Z"
+   "publishedAt": "2026-12-06T19:05:57.623Z"
   }
  ]
 }
