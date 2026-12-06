@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:08:54.889Z",
+ "generatedAt": "2026-12-06T10:44:07.495Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2644
+   "ms": 2668
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 0,
-   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2067
+   "reports": 2,
+   "note": "40 items, 1 about flooding in the last 24 h, 2 place match(es)",
+   "ms": 2061
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1567
+   "ms": 1556
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2056
+   "ms": 1512
   },
   {
    "id": "philstar",
@@ -89,10 +89,51 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1673
+   "ms": 1794
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "id": "97ccb4edc0d9",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "101321000",
+    "name": "Valencia City",
+    "level": "city",
+    "province": "Bukidnon",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 7.90417,
+   "lon": 125.09278,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2352851/bukidnon-responders-on-alert-as-easterlies-bring-heavy-rains",
+   "headline": "Bukidnon responders on alert as easterlies bring heavy rains",
+   "excerpt": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides. Christian…",
+   "publishedAt": "2026-12-06T10:04:59.000Z"
+  },
+  {
+   "id": "dcd422ca6e18",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "104307000",
+    "name": "El Salvador City",
+    "level": "city",
+    "province": "Misamis Oriental",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 8.56667,
+   "lon": 124.51667,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2352851/bukidnon-responders-on-alert-as-easterlies-bring-heavy-rains",
+   "headline": "Bukidnon responders on alert as easterlies bring heavy rains",
+   "excerpt": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides. Christian…",
+   "publishedAt": "2026-12-06T10:04:59.000Z"
+  }
+ ],
  "notices": [
   {
    "id": "225adeff0d3a",
@@ -102,7 +143,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-06T02:08:54.889Z"
+   "publishedAt": "2026-12-06T10:44:07.495Z"
   }
  ]
 }
