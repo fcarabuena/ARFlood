@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:05:57.623Z",
+ "generatedAt": "2026-12-07T01:25:38.153Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 5401
+   "ms": 2574
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 2,
-   "note": "40 items, 1 about flooding in the last 24 h, 2 place match(es)",
-   "ms": 1952
+   "reports": 7,
+   "note": "40 items, 3 about flooding in the last 24 h, 7 place match(es)",
+   "ms": 1823
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1522
+   "ms": 1554
   },
   {
    "id": "gma",
@@ -75,7 +75,7 @@
    "status": "ok",
    "found": 15,
    "reports": 0,
-   "note": "15 items, 1 about flooding in the last 24 h, 0 place match(es)",
+   "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
    "ms": 1511
   },
   {
@@ -89,10 +89,151 @@
    "found": 10,
    "reports": 2,
    "note": "10 items, 1 about flooding in the last 24 h, 2 place match(es)",
-   "ms": 1761
+   "ms": 1786
   }
  ],
  "reports": [
+  {
+   "id": "00c991a58098",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "097201000",
+    "name": "Dapitan City",
+    "level": "city",
+    "province": "Zamboanga Del Norte",
+    "region": "Zamboanga Peninsula",
+    "precision": "city"
+   },
+   "lat": 8.6549,
+   "lon": 123.4243,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353076/7-dapitan-barangays-flooded-due-to-easterlies",
+   "headline": "7 Dapitan barangays flooded due to easterlies",
+   "excerpt": "PAGADIAN CITY, Zamboanga del Sur – Flooding due to rains triggered by the prevailing easterlies over Mindanao on Sunday affected seven barangays in Dapitan City, Zamboanga del Norte, with emergency and relief teams…",
+   "publishedAt": "2026-12-06T21:43:45.000Z"
+  },
+  {
+   "id": "7eed658121f6",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "097322000",
+    "name": "Pagadian City",
+    "level": "city",
+    "province": "Zamboanga Del Sur",
+    "region": "Zamboanga Peninsula",
+    "precision": "city"
+   },
+   "lat": 7.82722,
+   "lon": 123.43639,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353076/7-dapitan-barangays-flooded-due-to-easterlies",
+   "headline": "7 Dapitan barangays flooded due to easterlies",
+   "excerpt": "PAGADIAN CITY, Zamboanga del Sur – Flooding due to rains triggered by the prevailing easterlies over Mindanao on Sunday affected seven barangays in Dapitan City, Zamboanga del Norte, with emergency and relief teams…",
+   "publishedAt": "2026-12-06T21:43:45.000Z"
+  },
+  {
+   "id": "240c41b231e0",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "101322000",
+    "name": "Cabanglasan",
+    "level": "municipality",
+    "province": "Bukidnon",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 8.07722,
+   "lon": 125.29917,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353048/350-residents-stranded-23-households-evacuated-amid-bukidnon-rains",
+   "headline": "350 residents stranded, 23 households evacuated amid Bukidnon rains",
+   "excerpt": "VALENCIA CITY, Bukidnon — Around 350 residents in Barangay Malayanan, San Fernando, Bukidnon, were stranded on Sunday afternoon after floodwaters and debris swamped the village’s lone steel footbridge, while…",
+   "publishedAt": "2026-12-06T21:10:13.000Z"
+  },
+  {
+   "id": "73c991efc58a",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "101321000",
+    "name": "Valencia City",
+    "level": "city",
+    "province": "Bukidnon",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 7.90417,
+   "lon": 125.09278,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353048/350-residents-stranded-23-households-evacuated-amid-bukidnon-rains",
+   "headline": "350 residents stranded, 23 households evacuated amid Bukidnon rains",
+   "excerpt": "VALENCIA CITY, Bukidnon — Around 350 residents in Barangay Malayanan, San Fernando, Bukidnon, were stranded on Sunday afternoon after floodwaters and debris swamped the village’s lone steel footbridge, while…",
+   "publishedAt": "2026-12-06T21:10:13.000Z"
+  },
+  {
+   "id": "b71092261150",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "101318031",
+    "name": "Malayanan, San Fernando",
+    "level": "barangay",
+    "city": "San Fernando",
+    "province": "Bukidnon",
+    "region": "Northern Mindanao",
+    "precision": "city"
+   },
+   "lat": 7.91778,
+   "lon": 125.32861,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353048/350-residents-stranded-23-households-evacuated-amid-bukidnon-rains",
+   "headline": "350 residents stranded, 23 households evacuated amid Bukidnon rains",
+   "excerpt": "VALENCIA CITY, Bukidnon — Around 350 residents in Barangay Malayanan, San Fernando, Bukidnon, were stranded on Sunday afternoon after floodwaters and debris swamped the village’s lone steel footbridge, while…",
+   "publishedAt": "2026-12-06T21:10:13.000Z"
+  },
+  {
+   "id": "60839acb6de7",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "160202000",
+    "name": "Butuan City",
+    "level": "city",
+    "province": "Agusan Del Norte",
+    "region": "Caraga",
+    "precision": "city"
+   },
+   "lat": 8.948,
+   "lon": 125.543,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353045/floods-landslide-hit-butuan",
+   "headline": "Floods, landslide hit Butuan",
+   "excerpt": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said. READ: Over 17,000 barangays face flood, landslide…",
+   "publishedAt": "2026-12-06T20:55:27.000Z"
+  },
+  {
+   "id": "b28234c6a7a7",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "160308000",
+    "name": "San Francisco",
+    "level": "municipality",
+    "province": "Agusan Del Sur",
+    "region": "Caraga",
+    "precision": "city"
+   },
+   "lat": 8.505,
+   "lon": 125.9771,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2353045/floods-landslide-hit-butuan",
+   "headline": "Floods, landslide hit Butuan",
+   "excerpt": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said. READ: Over 17,000 barangays face flood, landslide…",
+   "publishedAt": "2026-12-06T20:55:27.000Z"
+  },
   {
    "id": "aaa9d6c52d28",
    "kind": "news",
@@ -152,26 +293,6 @@
    "headline": "Bukidnon responders on alert as easterlies bring heavy rains",
    "excerpt": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides. Christian…",
    "publishedAt": "2026-12-06T10:04:59.000Z"
-  },
-  {
-   "id": "dcd422ca6e18",
-   "kind": "news",
-   "confidence": "medium",
-   "place": {
-    "psgc": "104307000",
-    "name": "El Salvador City",
-    "level": "city",
-    "province": "Misamis Oriental",
-    "region": "Northern Mindanao",
-    "precision": "city"
-   },
-   "lat": 8.56667,
-   "lon": 124.51667,
-   "source": "Inquirer.net",
-   "sourceUrl": "https://newsinfo.inquirer.net/2352851/bukidnon-responders-on-alert-as-easterlies-bring-heavy-rains",
-   "headline": "Bukidnon responders on alert as easterlies bring heavy rains",
-   "excerpt": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides. Christian…",
-   "publishedAt": "2026-12-06T10:04:59.000Z"
   }
  ],
  "notices": [
@@ -183,7 +304,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-06T19:05:57.623Z"
+   "publishedAt": "2026-12-07T01:25:38.153Z"
   }
  ]
 }
