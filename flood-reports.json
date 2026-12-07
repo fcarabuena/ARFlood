@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:25:38.153Z",
+ "generatedAt": "2026-12-07T10:22:14.677Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2574
+   "ms": 4305
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 7,
-   "note": "40 items, 3 about flooding in the last 24 h, 7 place match(es)",
-   "ms": 1823
+   "reports": 0,
+   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1929
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1554
+   "ms": 1588
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1511
+   "ms": 2633
   },
   {
    "id": "philstar",
@@ -89,7 +89,7 @@
    "found": 10,
    "reports": 2,
    "note": "10 items, 1 about flooding in the last 24 h, 2 place match(es)",
-   "ms": 1786
+   "ms": 1792
   }
  ],
  "reports": [
@@ -132,26 +132,6 @@
    "headline": "7 Dapitan barangays flooded due to easterlies",
    "excerpt": "PAGADIAN CITY, Zamboanga del Sur – Flooding due to rains triggered by the prevailing easterlies over Mindanao on Sunday affected seven barangays in Dapitan City, Zamboanga del Norte, with emergency and relief teams…",
    "publishedAt": "2026-12-06T21:43:45.000Z"
-  },
-  {
-   "id": "240c41b231e0",
-   "kind": "news",
-   "confidence": "medium",
-   "place": {
-    "psgc": "101322000",
-    "name": "Cabanglasan",
-    "level": "municipality",
-    "province": "Bukidnon",
-    "region": "Northern Mindanao",
-    "precision": "city"
-   },
-   "lat": 8.07722,
-   "lon": 125.29917,
-   "source": "Inquirer.net",
-   "sourceUrl": "https://newsinfo.inquirer.net/2353048/350-residents-stranded-23-households-evacuated-amid-bukidnon-rains",
-   "headline": "350 residents stranded, 23 households evacuated amid Bukidnon rains",
-   "excerpt": "VALENCIA CITY, Bukidnon — Around 350 residents in Barangay Malayanan, San Fernando, Bukidnon, were stranded on Sunday afternoon after floodwaters and debris swamped the village’s lone steel footbridge, while…",
-   "publishedAt": "2026-12-06T21:10:13.000Z"
   },
   {
    "id": "73c991efc58a",
@@ -273,26 +253,6 @@
    "headline": "Ozamiz residents evacuated amid heavy rains, flooding",
    "excerpt": "The city disaster risk reduction and management office evacuated residents of Barangay Maningcol here yesterday, as the CDRRMO warned people living in low-lying and landslide-prone areas to remain vigilant amid…",
    "publishedAt": "2026-12-06T16:00:00.000Z"
-  },
-  {
-   "id": "97ccb4edc0d9",
-   "kind": "news",
-   "confidence": "medium",
-   "place": {
-    "psgc": "101321000",
-    "name": "Valencia City",
-    "level": "city",
-    "province": "Bukidnon",
-    "region": "Northern Mindanao",
-    "precision": "city"
-   },
-   "lat": 7.90417,
-   "lon": 125.09278,
-   "source": "Inquirer.net",
-   "sourceUrl": "https://newsinfo.inquirer.net/2352851/bukidnon-responders-on-alert-as-easterlies-bring-heavy-rains",
-   "headline": "Bukidnon responders on alert as easterlies bring heavy rains",
-   "excerpt": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides. Christian…",
-   "publishedAt": "2026-12-06T10:04:59.000Z"
   }
  ],
  "notices": [
@@ -304,7 +264,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-07T01:25:38.153Z"
+   "publishedAt": "2026-12-07T10:22:14.677Z"
   }
  ]
 }
