@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:15:56.574Z",
+ "generatedAt": "2026-12-12T11:22:47.372Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 3057
+   "ms": 3045
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 0,
-   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1811
+   "reports": 1,
+   "note": "40 items, 1 about flooding in the last 24 h, 1 place match(es)",
+   "ms": 1950
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2878
+   "ms": 2139
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1522
+   "ms": 1529
   },
   {
    "id": "philstar",
@@ -89,9 +89,29 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1676
+   "ms": 1554
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "id": "1069ccffe0ba",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "031400000",
+    "name": "Bulacan",
+    "level": "province",
+    "region": "Central Luzon",
+    "precision": "province"
+   },
+   "lat": 15,
+   "lon": 121.08333,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2356329/court-orders-gardiolas-arrest-over-flood-works",
+   "headline": "Court orders Gardiola’s arrest over flood works",
+   "excerpt": "The Sandiganbayan on Friday ordered the arrest of Construction Workers Solidarity (CWS) Rep. Edwin Gardiola and 17 others for malversation in connection with P186 million worth of flood works projects in Bulacan…",
+   "publishedAt": "2026-12-12T05:42:00.000Z"
+  }
+ ],
  "notices": []
 }
