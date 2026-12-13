@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:10:49.200Z",
+ "generatedAt": "2026-12-13T18:16:31.501Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 3469
+   "ms": 3127
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 0,
-   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1886
+   "reports": 3,
+   "note": "40 items, 2 about flooding in the last 24 h, 3 place match(es)",
+   "ms": 1955
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2805
+   "ms": 3132
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1514
+   "ms": 1528
   },
   {
    "id": "philstar",
@@ -89,28 +89,66 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 3289
+   "ms": 3586
   }
  ],
  "reports": [
   {
-   "id": "1069ccffe0ba",
+   "id": "68d22a2cd16f",
    "kind": "news",
    "confidence": "medium",
    "place": {
-    "psgc": "031400000",
-    "name": "Bulacan",
+    "psgc": "063000000",
+    "name": "Iloilo",
     "level": "province",
-    "region": "Central Luzon",
+    "region": "Western Visayas",
     "precision": "province"
    },
-   "lat": 15,
-   "lon": 121.08333,
+   "lat": 11,
+   "lon": 122.66667,
    "source": "Inquirer.net",
-   "sourceUrl": "https://newsinfo.inquirer.net/2356329/court-orders-gardiolas-arrest-over-flood-works",
-   "headline": "Court orders Gardiola’s arrest over flood works",
-   "excerpt": "The Sandiganbayan on Friday ordered the arrest of Construction Workers Solidarity (CWS) Rep. Edwin Gardiola and 17 others for malversation in connection with P186 million worth of flood works projects in Bulacan…",
-   "publishedAt": "2026-12-12T05:42:00.000Z"
+   "sourceUrl": "https://newsinfo.inquirer.net/2357025/ds-garin-house-budget-amendments-reflect-actual-infrastructure-needs-after-typhoons-flooding",
+   "headline": "DS Garin: House budget amendments reflect actual infrastructure needs after typhoons, flooding",
+   "excerpt": "CHANGES in the physical condition of infrastructure project sites following successive typhoons and flooding have necessitated adjustments in government spending proposals, particularly for bridges, roads and other…",
+   "publishedAt": "2026-12-13T17:44:34.000Z"
+  },
+  {
+   "id": "1cb81d9532ec",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "112500000",
+    "name": "Davao Oriental",
+    "level": "province",
+    "region": "Davao Region",
+    "precision": "province"
+   },
+   "lat": 7.16667,
+   "lon": 126.33333,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2356822/easterlies-to-bring-rains-thunderstorms-across-ph-sunday-2",
+   "headline": "Easterlies to bring rains, thunderstorms across PH Sunday",
+   "excerpt": "MANILA, Philippines — The easterlies are affecting the country, bringing cloudy skies with scattered rains and thunderstorms over Caraga and Davao Oriental, the state weather bureau said Sunday. In its 4 a.m. weather…",
+   "publishedAt": "2026-12-13T08:33:15.000Z"
+  },
+  {
+   "id": "af9812d3b6e5",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "133900000",
+    "name": "Manila",
+    "level": "city",
+    "region": "NCR",
+    "precision": "city"
+   },
+   "lat": 14.59583,
+   "lon": 120.97722,
+   "source": "Inquirer.net",
+   "sourceUrl": "https://newsinfo.inquirer.net/2356822/easterlies-to-bring-rains-thunderstorms-across-ph-sunday-2",
+   "headline": "Easterlies to bring rains, thunderstorms across PH Sunday",
+   "excerpt": "MANILA, Philippines — The easterlies are affecting the country, bringing cloudy skies with scattered rains and thunderstorms over Caraga and Davao Oriental, the state weather bureau said Sunday. In its 4 a.m. weather…",
+   "publishedAt": "2026-12-13T08:33:15.000Z"
   }
  ],
  "notices": [
@@ -122,7 +160,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
    "headline": "Agusan river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-13T03:10:49.200Z"
+   "publishedAt": "2026-12-13T18:16:31.501Z"
   }
  ]
 }
