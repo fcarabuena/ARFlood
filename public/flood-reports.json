@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:22:47.372Z",
+ "generatedAt": "2026-12-13T03:10:49.200Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -25,8 +25,8 @@
    "status": "ok",
    "found": 22,
    "reports": 0,
-   "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 3045
+   "note": "22 basins, 1 not at \"Non-Flood Watch\"",
+   "ms": 3469
   },
   {
    "id": "google-news",
@@ -48,9 +48,9 @@
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
    "status": "ok",
    "found": 40,
-   "reports": 1,
-   "note": "40 items, 1 about flooding in the last 24 h, 1 place match(es)",
-   "ms": 1950
+   "reports": 0,
+   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1886
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2139
+   "ms": 2805
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1529
+   "ms": 1514
   },
   {
    "id": "philstar",
@@ -89,7 +89,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1554
+   "ms": 3289
   }
  ],
  "reports": [
@@ -113,5 +113,16 @@
    "publishedAt": "2026-12-12T05:42:00.000Z"
   }
  ],
- "notices": []
+ "notices": [
+  {
+   "id": "225adeff0d3a",
+   "kind": "official",
+   "confidence": "high",
+   "source": "PAGASA",
+   "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/agusan.pdf",
+   "headline": "Agusan river basin: Flood Watch",
+   "excerpt": "PAGASA basin hydrological forecast status for the Agusan river basin is \"Flood Watch\".",
+   "publishedAt": "2026-12-13T03:10:49.200Z"
+  }
+ ]
 }
