@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:23:47.475Z",
+ "generatedAt": "2026-12-17T15:58:06.478Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 2635
+   "ms": 3928
   },
   {
    "id": "google-news",
@@ -57,9 +57,11 @@
    "confidence": "medium",
    "url": "https://www.rappler.com/feed/",
    "terms": "robots.txt allows /feed/ for general bots; headline + excerpt + link only",
-   "status": "error",
-   "reason": "www.rappler.com answered HTTP 403",
-   "reports": 0
+   "status": "ok",
+   "found": 10,
+   "reports": 1,
+   "note": "10 items, 1 about flooding in the last 24 h, 1 place match(es)",
+   "ms": 1585
   },
   {
    "id": "gma",
@@ -72,7 +74,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1516
+   "ms": 1508
   },
   {
    "id": "philstar",
@@ -85,9 +87,29 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1670
+   "ms": 1774
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "id": "d7e8fde594e9",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "042100000",
+    "name": "Cavite",
+    "level": "province",
+    "region": "CALABARZON",
+    "precision": "province"
+   },
+   "lat": 14.26667,
+   "lon": 120.86667,
+   "source": "Rappler",
+   "sourceUrl": "https://www.rappler.com/philippines/luzon/revilla-advincula-districts-bulk-cavite-flood-control-contracts/",
+   "headline": "Revilla, Advincula districts get bulk of Cavite flood contracts under Romualdez speakership",
+   "excerpt": "The five most populated districts got the highest flood control allocations. These include the districts of Roy Loyola and the now-expelled Kiko Barzaga.",
+   "publishedAt": "2026-12-17T11:30:00.000Z"
+  }
+ ],
  "notices": []
 }
