@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:45:48.740Z",
+ "generatedAt": "2026-12-18T16:38:45.618Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 5026
+   "ms": 4867
   },
   {
    "id": "google-news",
@@ -61,7 +61,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1953
+   "ms": 1522
   },
   {
    "id": "gma",
@@ -74,7 +74,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1544
+   "ms": 1817
   },
   {
    "id": "philstar",
@@ -87,29 +87,9 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2242
+   "ms": 1773
   }
  ],
- "reports": [
-  {
-   "id": "d7e8fde594e9",
-   "kind": "news",
-   "confidence": "medium",
-   "place": {
-    "psgc": "042100000",
-    "name": "Cavite",
-    "level": "province",
-    "region": "CALABARZON",
-    "precision": "province"
-   },
-   "lat": 14.26667,
-   "lon": 120.86667,
-   "source": "Rappler",
-   "sourceUrl": "https://www.rappler.com/philippines/luzon/revilla-advincula-districts-bulk-cavite-flood-control-contracts/",
-   "headline": "Revilla, Advincula districts get bulk of Cavite flood contracts under Romualdez speakership",
-   "excerpt": "The five most populated districts got the highest flood control allocations. These include the districts of Roy Loyola and the now-expelled Kiko Barzaga.",
-   "publishedAt": "2026-12-17T11:30:00.000Z"
-  }
- ],
+ "reports": [],
  "notices": []
 }
