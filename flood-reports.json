@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:16:56.350Z",
+ "generatedAt": "2026-12-19T11:39:08.064Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 2757
+   "ms": 2902
   },
   {
    "id": "google-news",
@@ -61,7 +61,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1542
+   "ms": 1524
   },
   {
    "id": "gma",
@@ -87,7 +87,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1615
+   "ms": 1765
   }
  ],
  "reports": [],
