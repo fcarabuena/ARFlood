@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:43:38.971Z",
+ "generatedAt": "2026-12-21T08:33:29.469Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -26,7 +26,7 @@
    "found": 22,
    "reports": 0,
    "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 2829
+   "ms": 2885
   },
   {
    "id": "google-news",
@@ -46,9 +46,11 @@
    "confidence": "medium",
    "url": "https://newsinfo.inquirer.net/feed",
    "terms": "robots.txt allows /feed; headline + excerpt + link only",
-   "status": "error",
-   "reason": "newsinfo.inquirer.net answered HTTP 403",
-   "reports": 0
+   "status": "ok",
+   "found": 40,
+   "reports": 0,
+   "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1906
   },
   {
    "id": "rappler",
@@ -61,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 3731
+   "ms": 1518
   },
   {
    "id": "gma",
@@ -74,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2036
+   "ms": 2196
   },
   {
    "id": "philstar",
@@ -87,7 +89,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1713
+   "ms": 1772
   }
  ],
  "reports": [],
