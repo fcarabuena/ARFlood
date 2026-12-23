@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:38:37.541Z",
+ "generatedAt": "2026-12-23T01:36:06.945Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -24,9 +24,9 @@
    "terms": "Public PAGASA page; no robots.txt (HTTP 404 = no restrictions)",
    "status": "ok",
    "found": 22,
-   "reports": 0,
-   "note": "22 basins, 0 not at \"Non-Flood Watch\"",
-   "ms": 3437
+   "reports": 1,
+   "note": "22 basins, 1 not at \"Non-Flood Watch\"",
+   "ms": 2758
   },
   {
    "id": "google-news",
@@ -50,7 +50,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2008
+   "ms": 1900
   },
   {
    "id": "rappler",
@@ -63,7 +63,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2198
+   "ms": 4055
   },
   {
    "id": "gma",
@@ -76,7 +76,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1721
+   "ms": 1511
   },
   {
    "id": "philstar",
@@ -89,9 +89,30 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1641
+   "ms": 1591
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "id": "a1355b209748",
+   "kind": "official",
+   "confidence": "high",
+   "source": "PAGASA",
+   "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/angat-sub-basin.pdf",
+   "headline": "Angat Sub-basin river basin: Flood Watch",
+   "excerpt": "PAGASA basin hydrological forecast status for the Angat Sub-basin river basin is \"Flood Watch\".",
+   "publishedAt": "2026-12-23T01:36:06.945Z",
+   "place": {
+    "psgc": "031401000",
+    "name": "Angat",
+    "level": "municipality",
+    "province": "Bulacan",
+    "region": "Central Luzon",
+    "precision": "city"
+   },
+   "lat": 14.92815,
+   "lon": 121.02932
+  }
+ ],
  "notices": []
 }
