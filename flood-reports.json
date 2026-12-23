@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:36:06.945Z",
+ "generatedAt": "2026-12-23T08:28:34.316Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -11,9 +11,11 @@
    "confidence": "high",
    "url": "https://publicalert.pagasa.dost.gov.ph/feeds/",
    "terms": "Feed states \"Licensed under CC BY 4.0\"; no robots.txt (HTTP 404 = no restrictions)",
-   "status": "skipped",
-   "reason": "robots.txt unreachable (publicalert.pagasa.dost.gov.ph: fetch failed): treated as disallowed",
-   "reports": 0
+   "status": "ok",
+   "found": 94,
+   "reports": 0,
+   "note": "94 alerts in feed, 0 flood/rainfall alerts from the last 24 h",
+   "ms": 2833
   },
   {
    "id": "pagasa-basins",
@@ -26,7 +28,7 @@
    "found": 22,
    "reports": 1,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2758
+   "ms": 2909
   },
   {
    "id": "google-news",
@@ -50,7 +52,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1900
+   "ms": 1927
   },
   {
    "id": "rappler",
@@ -63,7 +65,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 4055
+   "ms": 1518
   },
   {
    "id": "gma",
@@ -76,7 +78,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1511
+   "ms": 1504
   },
   {
    "id": "philstar",
@@ -89,7 +91,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1591
+   "ms": 1757
   }
  ],
  "reports": [
@@ -101,7 +103,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/angat-sub-basin.pdf",
    "headline": "Angat Sub-basin river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Angat Sub-basin river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-23T01:36:06.945Z",
+   "publishedAt": "2026-12-23T08:28:34.316Z",
    "place": {
     "psgc": "031401000",
     "name": "Angat",
