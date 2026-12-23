@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T08:28:34.316Z",
+ "generatedAt": "2026-12-23T15:57:33.950Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -15,7 +15,7 @@
    "found": 94,
    "reports": 0,
    "note": "94 alerts in feed, 0 flood/rainfall alerts from the last 24 h",
-   "ms": 2833
+   "ms": 4784
   },
   {
    "id": "pagasa-basins",
@@ -28,7 +28,7 @@
    "found": 22,
    "reports": 1,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2909
+   "ms": 6284
   },
   {
    "id": "google-news",
@@ -52,7 +52,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1927
+   "ms": 1945
   },
   {
    "id": "rappler",
@@ -63,9 +63,9 @@
    "terms": "robots.txt allows /feed/ for general bots; headline + excerpt + link only",
    "status": "ok",
    "found": 10,
-   "reports": 0,
-   "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1518
+   "reports": 1,
+   "note": "10 items, 1 about flooding in the last 24 h, 1 place match(es)",
+   "ms": 1535
   },
   {
    "id": "gma",
@@ -78,7 +78,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1504
+   "ms": 1507
   },
   {
    "id": "philstar",
@@ -91,7 +91,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1757
+   "ms": 1716
   }
  ],
  "reports": [
@@ -103,7 +103,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/angat-sub-basin.pdf",
    "headline": "Angat Sub-basin river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Angat Sub-basin river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-23T08:28:34.316Z",
+   "publishedAt": "2026-12-23T15:57:33.950Z",
    "place": {
     "psgc": "031401000",
     "name": "Angat",
@@ -114,6 +114,24 @@
    },
    "lat": 14.92815,
    "lon": 121.02932
+  },
+  {
+   "id": "42f88d58444d",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "130000000",
+    "name": "NCR",
+    "level": "region",
+    "precision": "region"
+   },
+   "lat": 14.58333,
+   "lon": 121,
+   "source": "Rappler",
+   "sourceUrl": "https://www.rappler.com/environment/metro-manila-permeable-pavement-flood-garbage-solution/",
+   "headline": "Metro Manila turns glass waste into flood-ready pavements",
+   "excerpt": "Metro Manila Flood Management Project Manager RJ Dela Cruz says the MMDA opted to use glass instead of plastic to avoid generating microplastics that could potentially pollute waterways",
+   "publishedAt": "2026-12-23T11:55:25.000Z"
   }
  ],
  "notices": []
