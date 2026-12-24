@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:52:56.094Z",
+ "generatedAt": "2026-12-24T21:07:04.863Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -15,7 +15,7 @@
    "found": 94,
    "reports": 0,
    "note": "94 alerts in feed, 0 flood/rainfall alerts from the last 24 h",
-   "ms": 3535
+   "ms": 4222
   },
   {
    "id": "pagasa-basins",
@@ -28,7 +28,7 @@
    "found": 22,
    "reports": 1,
    "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 2788
+   "ms": 3273
   },
   {
    "id": "google-news",
@@ -52,7 +52,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1925
+   "ms": 2036
   },
   {
    "id": "rappler",
@@ -65,7 +65,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1517
+   "ms": 1552
   },
   {
    "id": "gma",
@@ -77,8 +77,8 @@
    "status": "ok",
    "found": 15,
    "reports": 0,
-   "note": "15 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1508
+   "note": "15 items, 1 about flooding in the last 24 h, 0 place match(es)",
+   "ms": 1543
   },
   {
    "id": "philstar",
@@ -89,9 +89,9 @@
    "terms": "robots.txt allows /rss/; headline + excerpt + link only",
    "status": "ok",
    "found": 10,
-   "reports": 0,
-   "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1752
+   "reports": 1,
+   "note": "10 items, 1 about flooding in the last 24 h, 1 place match(es)",
+   "ms": 1725
   }
  ],
  "reports": [
@@ -103,7 +103,7 @@
    "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/angat-sub-basin.pdf",
    "headline": "Angat Sub-basin river basin: Flood Watch",
    "excerpt": "PAGASA basin hydrological forecast status for the Angat Sub-basin river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-24T15:52:56.094Z",
+   "publishedAt": "2026-12-24T21:07:04.863Z",
    "place": {
     "psgc": "031401000",
     "name": "Angat",
@@ -114,6 +114,26 @@
    },
    "lat": 14.92815,
    "lon": 121.02932
+  },
+  {
+   "id": "cd1f6e02a08a",
+   "kind": "news",
+   "confidence": "medium",
+   "place": {
+    "psgc": "160202000",
+    "name": "Butuan City",
+    "level": "city",
+    "province": "Agusan Del Norte",
+    "region": "Caraga",
+    "precision": "city"
+   },
+   "lat": 8.948,
+   "lon": 125.543,
+   "source": "Philstar",
+   "sourceUrl": "https://www.philstar.com/nation/2026/12/25/2579030/marina-fines-cokaliong-shipping-lines-p130000",
+   "headline": "Marina fines Cokaliong Shipping Lines P130,000",
+   "excerpt": "The Maritime Industry Authority fined Cokaliong Shipping Lines P130,000 after its MV Filipinas Butuan experienced plumbing failure that resulted in partial flooding inside the ship.",
+   "publishedAt": "2026-12-24T16:00:00.000Z"
   }
  ],
  "notices": []
