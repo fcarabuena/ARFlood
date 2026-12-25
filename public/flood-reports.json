@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:07:04.863Z",
+ "generatedAt": "2026-12-25T01:36:10.718Z",
  "windowHours": 24,
  "disclaimer": "Automatically collected from PAGASA advisories and news headlines. Reports may be incomplete, outdated or imprecisely located. Always follow official advisories from PAGASA, NDRRMC and your LGU.",
  "userAgent": "FloodReadyBot/1.0 (+https://fcarabuena.github.io/ARFlood/; public flood-safety app, runs every 30 min)",
@@ -15,7 +15,7 @@
    "found": 94,
    "reports": 0,
    "note": "94 alerts in feed, 0 flood/rainfall alerts from the last 24 h",
-   "ms": 4222
+   "ms": 1830
   },
   {
    "id": "pagasa-basins",
@@ -26,9 +26,9 @@
    "terms": "Public PAGASA page; no robots.txt (HTTP 404 = no restrictions)",
    "status": "ok",
    "found": 22,
-   "reports": 1,
-   "note": "22 basins, 1 not at \"Non-Flood Watch\"",
-   "ms": 3273
+   "reports": 0,
+   "note": "22 basins, 0 not at \"Non-Flood Watch\"",
+   "ms": 2727
   },
   {
    "id": "google-news",
@@ -52,7 +52,7 @@
    "found": 40,
    "reports": 0,
    "note": "40 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 2036
+   "ms": 1797
   },
   {
    "id": "rappler",
@@ -65,7 +65,7 @@
    "found": 10,
    "reports": 0,
    "note": "10 items, 0 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1552
+   "ms": 1545
   },
   {
    "id": "gma",
@@ -78,7 +78,7 @@
    "found": 15,
    "reports": 0,
    "note": "15 items, 1 about flooding in the last 24 h, 0 place match(es)",
-   "ms": 1543
+   "ms": 1709
   },
   {
    "id": "philstar",
@@ -91,30 +91,10 @@
    "found": 10,
    "reports": 1,
    "note": "10 items, 1 about flooding in the last 24 h, 1 place match(es)",
-   "ms": 1725
+   "ms": 1562
   }
  ],
  "reports": [
-  {
-   "id": "a1355b209748",
-   "kind": "official",
-   "confidence": "high",
-   "source": "PAGASA",
-   "sourceUrl": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/hmd/riverbasin/angat-sub-basin.pdf",
-   "headline": "Angat Sub-basin river basin: Flood Watch",
-   "excerpt": "PAGASA basin hydrological forecast status for the Angat Sub-basin river basin is \"Flood Watch\".",
-   "publishedAt": "2026-12-24T21:07:04.863Z",
-   "place": {
-    "psgc": "031401000",
-    "name": "Angat",
-    "level": "municipality",
-    "province": "Bulacan",
-    "region": "Central Luzon",
-    "precision": "city"
-   },
-   "lat": 14.92815,
-   "lon": 121.02932
-  },
   {
    "id": "cd1f6e02a08a",
    "kind": "news",
